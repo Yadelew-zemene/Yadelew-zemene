@@ -12,13 +12,13 @@ My interests span neuro-symbolic AI, cognitive architectures, evolutionary compu
 - Neuro-Symbolic AI & Cognitive Architectures
 - Evolutionary Computation & Program Synthesis
 - Intelligent Agents & Automated Reasoning
-- Deep Learning & Generative AI
+- LLMs and Generative AI
 
 ## 🛠️ Technologies & Tools
 
-- **Programming:** Python, C++, JavaScript, TypeScript
+- **Programming:** Python, C++,Java, JavaScript, TypeScript
 - **AI & ML:** PyTorch, TensorFlow, Scikit-learn
-- **Neuro-Symbolic AI:** MeTTa, Hyperon, MOSES
+- **Neuro-Symbolic AI:** MeTTa, Hyperon
 - **Backend:** FastAPI, REST APIs, Node.js
 - **Frontend:** React, Next.js
 - **Databases & Tools:** PostgreSQL, Git, GitHub, Linux, Docker
